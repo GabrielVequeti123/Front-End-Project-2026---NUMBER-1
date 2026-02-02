@@ -1,0 +1,77 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    
+    width: 100%;
+    height: 100%;
+    background: #dc5555;
+
+}
+
+main {
+
+    width: 100%;
+    height: 100%;
+    
+}
+
+.welcome {
+
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: white;
+    font-size: 5em;
+    text-align: center;
+    margin-top: 5vh;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow:
+    1px 1px 0 #6b1e1e,
+    2px 2px 0 #6b1e1e,
+    3px 3px 0 #6b1e1e,
+    4px 4px 6px #6b1e1e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+}
+
+.iqtest {
+
+    font-size: 3.8em;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow:
+    1px 1px 0 #6b1e1e,
+    2px 2px 0 #6b1e1e,
+    3px 3px 0 #6b1e1e,
+    4px 4px 6px #6b1e1e;
+    margin-top: 5vh;
+    
+}
+
+.button-1 {
+
+    width: 25vh;
+    height: 7vh;
+    margin-left: 23%;
+    margin-top: 5vh;
+    border-radius: 20px;
+    font-size: 2em;
+    font-style: italic;
+    font-weight: bold;
+    border: 4px solid rgba(29, 7, 10, 0.768);
+    color: #421212;
+
+}
+
+.brain {
+
+    margin: 8vh;
+    width: 30vh;
+
+}
